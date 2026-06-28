@@ -63,10 +63,10 @@ if (!isset($_SESSION['student_id'])) {
                             <label for="category">Category <span class="required">*</span></label>
                             <select id="category" name="category" required>
                                 <option value="">Select category</option>
-                                <option value="infrastructure">Infrastructure</option>
-                                <option value="academic">Academic</option>
-                                <option value="hostel">Hostel</option>
-                                <option value="billing">Billing</option>
+                                <option value="Infrastructure">Infrastructure</option>
+                                <option value="Academic">Academic</option>
+                                <option value="Billing">Billing</option>
+                                <option value="Others">Others</option>
                             </select>
                         </div>
 
@@ -111,15 +111,15 @@ if (!isset($_SESSION['student_id'])) {
                                 <select id="filterStatus">
                                     <option value="">All Status</option>
                                     <option value="pending">Pending</option>
-                                    <option value="in-progress">In Progress</option>
+                                    <option value="in_progress">In Progress</option>
                                     <option value="resolved">Resolved</option>
                                 </select>
                                 <select id="filterCategory">
                                     <option value="">All Categories</option>
-                                    <option value="infrastructure">Infrastructure</option>
-                                    <option value="academic">Academic</option>
-                                    <option value="hostel">Hostel</option>
-                                    <option value="billing">Billing</option>
+                                    <option value="Infrastructure">Infrastructure</option>
+                                    <option value="Academic">Academic</option>
+                                    <option value="Billing">Billing</option>
+                                    <option value="Others">Others</option>
                                 </select>
                             </div>
                         </div>
